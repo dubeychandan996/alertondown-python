@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alertondown"
+version = "1.0.0"
+description = "Zero-dependency Python SDK & @heartbeat decorator for AlertOnDown.com global uptime monitoring, cron dead-man's-switch alerts, deploy markers & free edge diagnostics."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "AlertOnDown", email = "support@alertondown.com" }]
+keywords = [
+    "alertondown",
+    "uptime",
+    "monitoring",
+    "cron",
+    "heartbeat",
+    "dead-mans-switch",
+    "observability",
+    "sre",
+    "devops",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Monitoring",
+]
+
+[project.urls]
+Homepage = "https://alertondown.com"
+Documentation = "https://alertondown.com/docs/api"
+Repository = "https://github.com/dubeychandan996/alertondown-python"
+
+[project.scripts]
+alertondown-py = "alertondown.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["alertondown*"]
